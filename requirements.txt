@@ -1,0 +1,5 @@
+numpy>=1.24
+# Benchmark-only dependency (vectorized erf for the NumPy baseline).
+# Correctness tests fall back to math.erf when scipy is absent.
+scipy>=1.10
+pytest>=7.0

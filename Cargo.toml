@@ -1,0 +1,39 @@
+[package]
+name = "bitbatch"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["BitBatch Contributors"]
+description = "Zero-dependency hybrid block bitmap for fast integer ID set algebra and durable round-trips"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Christopher44007568/20261210"
+readme = "README.md"
+
+[lib]
+name = "bitbatch"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bitbatch"
+path = "src/main.rs"
+
+[[bin]]
+name = "bitbatch-bench"
+path = "src/bin/bench.rs"
+
+[[bin]]
+name = "bitbatch-acceptance"
+path = "src/bin/acceptance.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
+split-debuginfo = "unpacked"
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+
+[profile.bench]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

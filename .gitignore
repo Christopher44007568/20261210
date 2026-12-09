@@ -1,0 +1,6 @@
+/target
+**/*.rs.bk
+*.perf
+*.profraw
+/artifacts/benchmark-*.json
+/artifacts/acceptance-*.json

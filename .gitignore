@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+src/avro_stream/native/libavro_native.so

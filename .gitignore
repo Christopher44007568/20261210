@@ -1,0 +1,4 @@
+/thriftbench
+*.test
+coverage.out
+/tmp-*

@@ -1,0 +1,6 @@
+/build/
+*.o
+*.a
+/pgf_test
+/pgf_bench
+/artifacts/*.tmp

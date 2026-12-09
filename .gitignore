@@ -1,0 +1,9 @@
+# Go build artifacts
+/mimeflow
+/mimeflow-out/
+/bin/
+*.test
+*.out
+
+# Local benchmark binaries
+/tmp/

@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.pyc
+*.o
+*.so
+*.a
+core
+core.*
+/tmp_*

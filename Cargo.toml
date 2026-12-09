@@ -1,0 +1,24 @@
+[package]
+name = "delta-block-codec"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Checksummed integer delta blocks with batch decoding and fault isolation"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "delta_block_codec"
+path = "src/lib.rs"
+
+[[bin]]
+name = "delta-block-bench"
+path = "src/bin/bench_throughput.rs"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"
+panic = "unwind"
+
+[profile.test]
+opt-level = 1

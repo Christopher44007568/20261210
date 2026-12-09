@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emdstats"
+version = "1.0.0"
+description = "Deterministic shardable earth mover's distance (Wasserstein-1) statistics for two empirical distributions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "emdstats task" }]
+keywords = ["earth-mover-distance", "wasserstein", "emd", "statistics", "streaming", "sharding"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.scripts]
+emdstats = "emdstats.cli:main"
+
+[tool.setuptools]
+packages = ["emdstats"]
+
+[tool.setuptools.package-data]
+emdstats = ["native/*.c", "native/*.sh", "native/*.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

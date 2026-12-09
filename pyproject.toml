@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stratified-risk"
+version = "1.0.0"
+description = "稀疏流式分层风险比较：乱序分片与整表一次计算一致，含零事件/单样本/负计数显式处理与 5M+ 条/秒吞吐"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+stratified-risk = "stratified_risk.cli:main"
+
+[tool.setuptools]
+packages = ["stratified_risk"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"

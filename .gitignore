@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+*.o
+*.so
+*.so.*
+*.a
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Local harness artifacts (platform-managed; bench/results is tracked)
+/artifacts/
+
+# Editor / OS
+.DS_Store
+*.swp

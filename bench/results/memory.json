@@ -1,0 +1,35 @@
+{
+  "gate": "index_bytes <= 1.5 * pattern_text_bytes",
+  "contract_workloads": [
+    {
+      "workload": "keywords-200k-len8-32",
+      "patterns": 200000,
+      "pattern_text_bytes": 3995436,
+      "index_bytes": 3710724,
+      "index_ratio": 0.9287,
+      "gate_limit": 1.5,
+      "pass": true,
+      "process_rss_kb": 137096
+    },
+    {
+      "workload": "words-150k-len10-24",
+      "patterns": 150000,
+      "pattern_text_bytes": 2550767,
+      "index_bytes": 3110724,
+      "index_ratio": 1.2195,
+      "gate_limit": 1.5,
+      "pass": true,
+      "process_rss_kb": 136088
+    },
+    {
+      "workload": "keywords-500k-len10-30",
+      "patterns": 500000,
+      "pattern_text_bytes": 9996653,
+      "index_bytes": 8621444,
+      "index_ratio": 0.8624,
+      "gate_limit": 1.5,
+      "pass": true,
+      "process_rss_kb": 332808
+    }
+  ]
+}

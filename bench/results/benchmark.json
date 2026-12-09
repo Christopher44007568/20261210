@@ -1,0 +1,16 @@
+{
+  "profile": "binary",
+  "patterns": 120000,
+  "pattern_text_bytes": 240000,
+  "index_bytes": 1702148,
+  "index_ratio": 7.0923,
+  "input_bytes": 268435456,
+  "hits": 24967,
+  "tail_marker_ok": true,
+  "iters_gbps": [3.996, 3.532, 1.988],
+  "median_gbps": 3.532,
+  "best_gbps": 3.996,
+  "min_required_gbps": 2.0,
+  "speed_gate_ok": true,
+  "gate_ok": true
+}

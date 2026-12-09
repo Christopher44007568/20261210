@@ -1,0 +1,5 @@
+# pdf_fragments uses only the Python 3.9+ standard library.
+# No third-party packages are required to run the parser, CLI or tests.
+#
+# Optional, only if you prefer pytest over unittest:
+# pytest>=7

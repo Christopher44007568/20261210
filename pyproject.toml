@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-fragments"
+version = "1.0.0"
+description = "Streaming parser for network-captured PDF fragments with stable object ids, byte ranges and reference graph"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "pdf-fragments" }]
+dependencies = []
+
+[project.scripts]
+pdf-fragment-parse = "pdf_fragments.cli:main"
+
+[tool.setuptools]
+packages = ["pdf_fragments"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"

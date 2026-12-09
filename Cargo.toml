@@ -1,0 +1,33 @@
+[package]
+name = "ordered-stream-merge"
+version = "0.1.0"
+edition = "2021"
+description = "Stable chunked multi-way merge for up to one hundred ordered sources"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "ordered_stream_merge"
+path = "src/lib.rs"
+
+[[bin]]
+name = "merge_acceptance"
+path = "src/bin/merge_acceptance.rs"
+
+[[bin]]
+name = "bench_merge"
+path = "src/bin/bench_merge.rs"
+
+[[bin]]
+name = "memory_check"
+path = "src/bin/memory_check.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
+strip = true
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+
+[profile.test]
+opt-level = 1

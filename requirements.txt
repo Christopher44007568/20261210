@@ -1,0 +1,3 @@
+# The service and all acceptance checks use only the Python standard library.
+# pytest is optional; `python3 -m unittest discover -s tests` is the default runner.
+pytest>=8.0

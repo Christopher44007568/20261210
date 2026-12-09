@@ -1,0 +1,17 @@
+@prefix ex: <http://example.com/ns/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@base <http://example.com/base/> .
+
+# Prefixes are resolved when each statement is committed.
+ex:alice ex:name "Alice"@en ;
+          ex:age 30 ;
+          ex:home <people/alice> ;
+          ex:tags ( ex:admin "turtle" 2 ) .
+
+[ ex:label "Anonymous node" ; ex:source <relative-source> ] .
+
+_:shared ex:knows _:shared .
+
+ex:multiline ex:text """line one
+line two
+\u00e9scaped""" .

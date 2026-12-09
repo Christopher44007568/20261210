@@ -1,0 +1,11 @@
+/build/
+*.o
+*.a
+*.so
+*.dSYM/
+__pycache__/
+*.pyc
+/artifacts/*.log
+gmon.out
+*.gcno
+*.gcda

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Keep the prebuilt ctypes kernel (needed by the zero-setup acceptance).
+!stochround/native/libsrkernel.so

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stochround"
+version = "1.0.0"
+description = "Deterministic stochastic-rounding updater for low-precision parameters (accumulation, sharding, seeds, recovery)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["stochround"]

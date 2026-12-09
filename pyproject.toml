@@ -1,0 +1,9 @@
+[project]
+name = "contingency-merge-test"
+version = "0.1.0"
+description = "Mergeable sparse contingency tables with exact counts and high-precision Pearson chi-square tests"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

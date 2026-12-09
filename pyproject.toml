@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infostat"
+version = "1.0.0"
+description = "High-accuracy entropy and mutual-information statistics for streaming shards"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "infostat" }]
+keywords = ["entropy", "mutual-information", "statistics", "streaming", "shards"]
+dependencies = []
+
+[project.scripts]
+infostat = "infostat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["infostat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

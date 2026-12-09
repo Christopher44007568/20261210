@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+*.pyc
+*.o
+*.a
+*.so
+core
+core.*
+artifacts/python-cli/
+artifacts/bench-smoke.json

@@ -1,0 +1,30 @@
+[package]
+name = "rank-correlation"
+version = "0.1.0"
+edition = "2021"
+description = "Mergeable exact Spearman rank correlation with average ranks and tie corrections"
+license = "MIT"
+
+[lib]
+name = "rank_correlation"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rankcorr"
+path = "src/main.rs"
+
+[[bin]]
+name = "bench_throughput"
+path = "src/bin/bench_throughput.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
+strip = true
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+
+[profile.test]
+opt-level = 1
+

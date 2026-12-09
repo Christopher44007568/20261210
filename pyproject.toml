@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loo-residual-anomaly"
+version = "1.0.0"
+description = "Weighted leave-one-out residual anomaly statistics for small, incomplete tabular data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["loo_residual"]

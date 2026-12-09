@@ -1,0 +1,6 @@
+/target
+/*.json
+/artifacts/*
+!/artifacts/.gitkeep
+*.profraw
+*.dSYM

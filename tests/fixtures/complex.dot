@@ -1,0 +1,31 @@
+// Leading comment with structural characters: { [ ( ) } ]
+/* Block comment spanning
+   lines and containing } ] ) ( { [ */
+# Hash comment also contains { } [ ]
+
+strict digraph "Complex Graph" {
+  graph [rankdir=LR, bgcolor="#ffffff", label="Graph {x} \"quoted\""];
+  node [shape=box, style=filled, color="#eeeeee"];
+  edge [fontname="Helvetica"];
+
+  alpha:port_a:e [label="Alpha { } ( )", tooltip="a\"b"];
+  "Beta Node" : "port:name" : nw [label="Beta"];
+  alpha -> beta:2 [label="first edge", penwidth=2];
+  beta -- gamma [style=dashed, color=gray];
+  alpha -> delta -> epsilon [label="chain"];
+
+  subgraph cluster_core {
+    label="Core { cluster }";
+    core_node [label="Core", color=blue];
+    core_node -> delta:p [color=navy];
+    {
+      inner_node [rank=same, x=1];
+      inner_node -> core_node;
+      inner_node -> { gamma epsilon };
+    }
+  }
+
+  core_node [label="Duplicate core definition", color=red];
+  candidates -> { core_node inner_node };
+  X,Y -> P,Q [color=green];
+}

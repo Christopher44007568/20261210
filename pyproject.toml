@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grpc-web-framer"
+version = "1.0.0"
+description = "Incremental, bounded-state gRPC-Web response stream framer for binary and base64-text bodies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Codex" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["grpc_web_framer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

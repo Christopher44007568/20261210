@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pack-indexer"
+version = "1.0.0"
+description = "High-throughput Git pack indexer with delta-chain recovery and integrity verification"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pack-index = "pack_indexer.cli:main"
+
+[tool.setuptools]
+packages = ["pack_indexer"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"

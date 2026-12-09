@@ -1,0 +1,9 @@
+/bin/
+/build/
+*.test
+*.out
+__pycache__/
+.pytest_cache/
+artifacts/*.bin
+artifacts/*.class
+coverage.out

@@ -1,0 +1,95 @@
+{
+  "q": "0.05",
+  "input_rows": 26,
+  "m": 18,
+  "k": 13,
+  "discoveries": [
+    "H014",
+    "H001",
+    "H015",
+    "H009",
+    "H002",
+    "H003",
+    "H010",
+    "H004",
+    "H016",
+    "H011",
+    "H012",
+    "H005",
+    "H017"
+  ],
+  "boundary_p": "3/100",
+  "boundary_critical": "13/360",
+  "duplicate_rows_removed": 1,
+  "quarantine": [
+    {
+      "shard": 0,
+      "line": 10,
+      "id": "M001",
+      "raw": "NA",
+      "reason": "missing"
+    },
+    {
+      "shard": 0,
+      "line": 11,
+      "id": "M002",
+      "raw": "",
+      "reason": "missing"
+    },
+    {
+      "shard": 1,
+      "line": 8,
+      "id": "M003",
+      "raw": "NaN",
+      "reason": "nonfinite"
+    },
+    {
+      "shard": 1,
+      "line": 9,
+      "id": "M004",
+      "raw": "null",
+      "reason": "missing"
+    },
+    {
+      "shard": 1,
+      "line": 10,
+      "id": "X001",
+      "raw": "not-a-p",
+      "reason": "unparsable"
+    },
+    {
+      "shard": 2,
+      "line": 7,
+      "id": "M005",
+      "raw": "1.5",
+      "reason": "out_of_range"
+    },
+    {
+      "shard": 2,
+      "line": 8,
+      "id": "M006",
+      "raw": "-0.1",
+      "reason": "out_of_range"
+    }
+  ],
+  "ranks": {
+    "H001": 2,
+    "H002": 5,
+    "H003": 6,
+    "H004": 8,
+    "H005": 12,
+    "H006": 14,
+    "H007": 15,
+    "H008": 16,
+    "H009": 4,
+    "H010": 7,
+    "H011": 10,
+    "H012": 11,
+    "H013": 17,
+    "H014": 1,
+    "H015": 3,
+    "H016": 9,
+    "H017": 13,
+    "H018": 18
+  }
+}

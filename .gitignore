@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.so
+/bench/__pycache__/
+/tests/__pycache__/

@@ -1,0 +1,5 @@
+# Runtime: Python 3.10+ standard library only (ctypes + ctypes arrays).
+# The C++ core is built by ./build.sh (g++/clang++ with C++17).
+#
+# Optional, only for running the suite with pytest instead of unittest:
+# pytest>=7.0

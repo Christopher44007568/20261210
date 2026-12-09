@@ -1,0 +1,27 @@
+[package]
+name = "bounded-mpmc-queue"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Fixed-capacity, cancellation-aware MPMC FIFO queue"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "bounded_mpmc_queue"
+path = "src/lib.rs"
+
+[[bin]]
+name = "queue_acceptance"
+path = "src/bin/queue_acceptance.rs"
+
+[[bench]]
+name = "queue_bench"
+harness = false
+
+[profile.release]
+opt-level = 3
+debug = false
+overflow-checks = false
+lto = "thin"
+codegen-units = 1
+panic = "unwind"

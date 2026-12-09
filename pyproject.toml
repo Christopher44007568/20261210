@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ksdiff"
+version = "1.0.0"
+description = "Exact, chunk-safe two-sample Kolmogorov-Smirnov distribution difference component"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ksdiff-task" }]
+keywords = ["kolmogorov-smirnov", "distribution-test", "two-sample", "chunked", "deterministic"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.scripts]
+ksdiff = "ksdiff.cli:main"
+
+[tool.setuptools]
+packages = ["ksdiff"]
+
+[tool.setuptools.package-data]
+ksdiff = ["native/*.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

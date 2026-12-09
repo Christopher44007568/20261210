@@ -1,0 +1,2 @@
+# Runtime requires only the Python 3.10+ standard library.
+# The optional C++ accelerator is built by `bash build.sh` with g++/clang++.

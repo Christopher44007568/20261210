@@ -1,0 +1,4 @@
+[build]
+# The acceptance environment is this same x86_64 machine.  Native tuning keeps
+# the scalar batch kernel competitive without adding a third-party dependency.
+rustflags = ["-C", "target-cpu=native"]

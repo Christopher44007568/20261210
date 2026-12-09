@@ -1,0 +1,34 @@
+[package]
+name = "rectsum2d"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Exact blocked 2D prefix sums and high-throughput batch rectangle queries"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Christopher44007568/20261210"
+readme = "README.md"
+
+[lib]
+name = "rectsum2d"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "rectsum-bench"
+path = "src/bin/bench.rs"
+
+[[bin]]
+name = "rectsum-acceptance"
+path = "src/bin/acceptance.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
+split-debuginfo = "unpacked"
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+
+[profile.test]
+opt-level = 2
+codegen-units = 1

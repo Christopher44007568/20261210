@@ -1,0 +1,7 @@
+{"event_id": 1001, "success": true, "weight": 1.0}
+{"event_id": 1002, "success": false, "weight": 1.0}
+{"event_id": 1001, "success": true, "weight": 1.0}
+{"event_id": "evt-0007", "success": "yes", "weight": 2.5}
+{"event_id": 2001, "success": false, "weight": 1000000000000}
+{"event_id": 2001, "success": true, "weight": 1000000000000}
+{"event_id": "evt-0008", "success": 1}

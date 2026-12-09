@@ -1,0 +1,27 @@
+[package]
+name = "rate-interval"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Streaming weighted Beta-posterior success-rate interval estimator with exact event dedup and fixed-size state"
+license = "MIT"
+
+[lib]
+name = "rate_interval"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rate-interval"
+path = "src/bin/rate_interval.rs"
+
+[[bin]]
+name = "bench-throughput"
+path = "src/bin/bench_throughput.rs"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+strip = "none"
+
+[profile.test]
+opt-level = 1

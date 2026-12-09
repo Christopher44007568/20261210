@@ -1,0 +1,13 @@
+/build/
+*.o
+*.a
+*.so
+*.obj
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/acceptance-corpus/
+artifacts/acceptance-cli-output/
+artifacts/acceptance-failures/
+*.core
+core

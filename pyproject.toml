@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cluster-compare"
+version = "1.0.0"
+description = "Robust comparison of two cluster label assignments (ARI and AMI) with sparse counting"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["numpy"]
+test = ["pytest", "scikit-learn", "numpy"]
+
+[tool.setuptools]
+packages = ["cluster_compare"]

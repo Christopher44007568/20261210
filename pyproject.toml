@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psi-population-stability"
+version = "1.0.0"
+description = "Deterministic Population Stability Index (PSI) component: fixed/dynamic binning, explicit empty bins, constant/extreme features, order-independent multi-batch merge, 1M+ updates/s and fixed O(K) state."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "psi delivery" }]
+keywords = ["psi", "population-stability-index", "credit-risk", "binning", "streaming", "monitoring"]
+dependencies = []
+
+[project.scripts]
+psi = "psi.cli:main"
+
+[tool.setuptools]
+packages = ["psi"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

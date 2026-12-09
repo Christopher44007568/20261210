@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paircorr"
+version = "1.0.0"
+description = "Pairwise-missing correlation matrix statistics: streaming Welford summaries, shard merge, multi-worker support, explicit zero-variance status."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "paircorr delivery" }]
+keywords = ["correlation", "missing-data", "pairwise-deletion", "streaming", "incremental", "sharding"]
+dependencies = []
+
+[project.scripts]
+paircorr = "paircorr.cli:main"
+
+[tool.setuptools]
+packages = ["paircorr"]
+
+[tool.setuptools.package-data]
+paircorr = ["native/*.so", "native/*.cpp"]

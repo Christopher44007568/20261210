@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+# NOTE: paircorr/native/libpaircorr.so and artifacts/ are delivered on purpose.

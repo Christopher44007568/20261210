@@ -1,0 +1,6 @@
+# paircorr has zero third-party runtime dependencies: Python >= 3.10 standard library.
+# The optional acceleration core is C++17 built with g++ (scripts/build_native.sh)
+# and the prebuilt paircorr/native/libpaircorr.so is shipped in the repository.
+#
+# Development/verification only (not required):
+# pytest>=7  # optional; the bundled run_all_tests.py uses unittest

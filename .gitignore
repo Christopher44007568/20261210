@@ -1,0 +1,9 @@
+# Go build artifacts
+/mysqlbench
+/cmd/mysqlbench/mysqlbench
+*.test
+*.out
+# profiling
+*.prof
+# OS/editor
+.DS_Store

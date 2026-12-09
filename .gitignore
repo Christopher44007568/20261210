@@ -1,0 +1,5 @@
+/amqpbench
+*.test
+/coverage.out
+*.so
+*.a

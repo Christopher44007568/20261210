@@ -1,0 +1,9 @@
+/build/
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+__pycache__/
+*.pyc
+.cache/
